@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="ltr"
+    android:padding="0dp" android:clipChildren="true" android:clipToPadding="true">
+    <FrameLayout android:id="@+id/widget_canvas" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:layout_gravity="center" android:padding="0dp" android:clipChildren="true" android:clipToPadding="true">
+    <FrameLayout android:id="@+id/widget_surface_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="visible" android:importantForAccessibility="no">
+        <FrameLayout android:id="@+id/widget_surface" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:background="@drawable/widget_background"></FrameLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_icon_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <FrameLayout android:id="@+id/widget_icon" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" ><ImageView android:id="@+id/widget_tile" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:importantForAccessibility="no" android:src="@drawable/widget_icon_tile" />
+            <TextView android:id="@+id/widget_emoji" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:importantForAccessibility="no" android:includeFontPadding="false" android:gravity="center" /></FrameLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_ring_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_ring" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_count_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_count" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_check_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_check" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:src="@drawable/widget_check" android:scaleType="fitCenter"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_name_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_name" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_description_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_description" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_status_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_status" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_week_label_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_week_label" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_week_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_week" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_month_label_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_month_label" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_month_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_month" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_heatmap_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <ImageView android:id="@+id/widget_heatmap" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="no" android:scaleType="center"></ImageView>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/widget_action_slot" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:importantForAccessibility="no">
+        <FrameLayout android:id="@+id/widget_action" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:importantForAccessibility="yes" android:clickable="true" android:focusable="true"></FrameLayout>
+    </FrameLayout>
+    </FrameLayout>
+    <ImageView android:id="@+id/widget_prompt" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:visibility="gone" android:contentDescription="点击选择习惯" android:scaleType="fitCenter" />
+</FrameLayout>

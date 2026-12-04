@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 168" fill="#ffffff">
+  <g>
+    <path d="M128 150 Q22 86 118 14" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+    <path transform="translate(114.0 148.6) rotate(123.9) scale(0.82)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(94.6 133.8) rotate(131.5) scale(0.91)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(78.9 117.1) rotate(143.3) scale(1.00)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(69.0 99.6) rotate(159.4) scale(1.05)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(65.4 81.4) rotate(179.2) scale(1.06)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(68.4 62.9) rotate(-161.4) scale(1.03)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(77.8 44.7) rotate(-145.9) scale(0.97)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(92.9 26.9) rotate(-134.7) scale(0.88)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+  </g>
+  <g transform="translate(360 0) scale(-1 1)">
+    <path d="M128 150 Q22 86 118 14" fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round"/>
+    <path transform="translate(114.0 148.6) rotate(123.9) scale(0.82)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(94.6 133.8) rotate(131.5) scale(0.91)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(78.9 117.1) rotate(143.3) scale(1.00)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(69.0 99.6) rotate(159.4) scale(1.05)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(65.4 81.4) rotate(179.2) scale(1.06)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(68.4 62.9) rotate(-161.4) scale(1.03)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(77.8 44.7) rotate(-145.9) scale(0.97)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+    <path transform="translate(92.9 26.9) rotate(-134.7) scale(0.88)" d="M0 0 C3.2 -6.2 13 -3.4 15.5 0 C13 3.4 3.2 6.2 0 0 Z"/>
+  </g>
+</svg>
